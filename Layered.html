@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layered Architecture Example</title>
+    <!-- Presentation Layer -->
+    <link rel="stylesheet" href="styles.css"> <!-- Separate CSS for UI presentation -->
+</head>
+
+<body>
+    <!-- Presentation Layer: User Interface -->
+    <header>
+        <h1>Welcome to the Layered Architecture Example</h1>
+    </header>
+
+    <nav>
+        <!-- This is part of the presentation layer for navigation -->
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <!-- Content related to Home (Presentation Layer) -->
+        <h2>Home</h2>
+        <p>This is the home section of the page, showcasing the Presentation Layer.</p>
+    </section>
+
+    <section id="about">
+        <!-- Business Logic Layer -->
+        <h2>About</h2>
+        <p>Here you will learn about the underlying business logic.</p>
+        <!-- Business Logic might interact with API or data here -->
+    </section>
+
+    <section id="services">
+        <!-- Data Layer: Placeholder for data-driven content -->
+        <h2>Services</h2>
+        <div id="services-list">
+            <!-- Imagine this is dynamically populated by a backend service -->
+            <p>Loading services...</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Layered Architecture Inc.</p>
+    </footer>
+
+    <!-- Business Logic Layer: JavaScript (for logic) -->
+    <script src="app.js"></script> <!-- JavaScript handles the business logic -->
+</body>
+
+</html>
